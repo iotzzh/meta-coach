@@ -1,0 +1,14 @@
+{
+  "name": "meta-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 代谢私教 — 极简 AI 饮食/体重管家 + 确定性动态 TDEE 算法引擎",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently -n API,WEB -c cyan,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "test": "npm test --prefix backend"
+  }
+}
